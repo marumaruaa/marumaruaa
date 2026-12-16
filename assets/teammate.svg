@@ -39,8 +39,7 @@
 <g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;.38;.41;1"/>
 <animateTransform type="translate" attributeName="transform" dur="12s" repeatCount="indefinite" values="64 0;64 0;451 0;467 0;467 0" keyTimes="0;.04;.265;.31;1"/>
 <rect x="-14" y="28" width="28" height="32" fill="#fcfaf1" stroke="#516683" stroke-width="2"/>
-<text x="0" y="39" font-family="monospace" font-size="10" text-anchor="middle" fill="#101621" font-weight="bold">PLAN</text>
-<path stroke="#4681bc" stroke-width="2" d="M-10 44H9M-10 49H4M-10 54H8"/></g>
+<path stroke="#4681bc" stroke-width="2" d="M-10 34H9M-10 39H5M-10 44H9M-10 49H4M-10 54H8"/></g>
 <g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.29;0.3;0.39;0.4;1"/><path d="M500 13l4 4 10-11" stroke="#63e6ad" stroke-width="3" fill="none"/></g>
 <g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.485;0.495;0.97;0.98;1"/>
 <rect x="245" y="59" width="121" height="5" fill="#8999ae"/><rect x="254" y="64" width="5" height="10" fill="#8999ae"/><rect x="352" y="64" width="5" height="10" fill="#8999ae"/><rect x="247" y="56" width="24" height="3" fill="#f0f5fc"/><rect x="341" y="56" width="24" height="3" fill="#f0f5fc"/><rect x="301" y="52" width="8" height="7" fill="#f0f5fc"/>
