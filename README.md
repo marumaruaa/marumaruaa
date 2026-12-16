@@ -9,4 +9,4 @@
 
 ### 🎓 Certifications
 - 데이터분석 준전문가 (ADsP)　[📄](assets/adsp-public.png "ADsP 자격증 보기")
-- 정보처리기사 (필기 합격)
+- 정보처리기사 (필기 합격) · 실기 결과 발표 예정 (12.18)
