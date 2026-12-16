@@ -8,5 +8,5 @@
 단순한 아이디어에서 시작해 실제로 사용할 수 있는 결과물을 만드는 것을 목표로 합니다.
 
 ### 🎓 Certifications
-- 데이터분석 준전문가 (ADsP)　[📄 자격증 보기](assets/adsp-public.png)
+- 데이터분석 준전문가 (ADsP)　[📄](assets/adsp-public.png "ADsP 자격증 보기")
 - 정보처리기사 (필기 합격)
