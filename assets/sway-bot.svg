@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="96" height="96">
+<title>제자리에서 갸웃거리는 흑백 로봇</title>
+<style>
+.sway{transform-origin:27px 54px;animation:sway 2.8s ease-in-out infinite}
+.look{animation:look 2.8s ease-in-out infinite}
+.eyes{transform-origin:27px 25px;animation:blink 4s infinite}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes look{0%,100%{transform:translateX(-1px)}50%{transform:translateX(1px)}}
+@keyframes blink{0%,60%,66%,100%{transform:scaleY(1)}63%{transform:scaleY(.12)}}
+@media(prefers-reduced-motion:reduce){.sway,.look,.eyes{animation:none}}
+</style>
+<g transform="translate(5 0)"><ellipse cx="27" cy="59" rx="15" ry="2" fill="#888888" opacity=".28"/>
+<g class="sway" stroke="#101010" stroke-width="2.5" fill="#ffffff">
+<rect x="8" y="38" width="7" height="13" rx="3"/><rect x="39" y="38" width="7" height="13" rx="3"/>
+<path d="M27 17V9" stroke-width="3"/>
+<path d="M24 6h6v6h-6Z" fill="#ffffff"/>
+<path d="M15 35h24v16h-5v3H20v-3h-5Z"/>
+<path d="M10 19h4v-4h26v4h4v14h-4v4H14v-4h-4Z"/>
+<rect x="15" y="20" width="24" height="12" rx="4" fill="#101010" stroke="none"/>
+<g class="look"><path class="eyes" stroke="none" fill="#ffffff" d="M20 23h4v6h-4ZM30 23h4v6h-4Z"/></g>
+<path stroke="none" fill="#101010" d="M21 41h12v6H21Z"/>
+<path stroke="#ffffff" d="M24 44h6"/>
+<path stroke="none" fill="#bbbbbb" d="M15 16.5h15v2H15Z" opacity=".7"/>
+</g></g></svg>

@@ -1,4 +1,4 @@
-## <img src="assets/mint-bot.svg" width="52" align="middle" alt="손 흔드는 로봇"> Building with AI
+## <img src="assets/sway-bot.svg" width="52" align="middle" alt="제자리에서 갸웃거리는 로봇"> Building with AI
 
 안녕하세요, AI를 활용해 아이디어를 현실로 구현하는 **조정훈**입니다.  
 프로그램과 게임을 비롯한 다양한 프로젝트를 직접 기획하고 개발하고 있습니다.
