@@ -10,3 +10,7 @@
 ### 🎓 Certifications
 - 데이터분석 준전문가 (ADsP)　[📄](assets/adsp-public.png "ADsP 자격증 보기")
 - 정보처리기사 (필기 합격) · 실기 결과 발표 예정 (12.18)
+
+### 💻 Developer Accounts
+- <img src="assets/steam.svg" width="18" height="18" align="middle" alt=""> Steamworks Developer
+- <img src="assets/apple.svg" width="18" height="18" align="middle" alt=""> Apple Developer Program
