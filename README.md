@@ -12,5 +12,5 @@
 - 정보처리기사 (필기 합격) · 실기 결과 발표 예정 (12.18)
 
 ### 💻 Developer Accounts
-- Steamworks Developer
-- Apple Developer Program
+- Steamworks Developer　[📄](assets/steam-dashboard.png "Steamworks 대시보드 보기")
+- Apple Developer Program　[📄](assets/apple-membership.png "Apple 개발자 프로그램 주문 확인 화면 보기")
