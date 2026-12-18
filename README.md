@@ -20,6 +20,7 @@
 **Activities**
 
 - Steam 게임 등록 및 출시 후 운영
+- Apple App Store 모바일 앱 출시 예정
 - PlayX4 게임 전시 참가
 - 상명대학교 게임전공 학생회 홍보부장
 
