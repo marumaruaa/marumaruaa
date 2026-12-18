@@ -8,8 +8,8 @@
 단순한 아이디어에서 시작해 실제로 사용할 수 있는 결과물을 만드는 것을 목표로 합니다.
 
 ### 🎓 Certifications
+- 정보처리기사　[📄](assets/engineer-public.pdf "정보처리기사 자격증 보기")
 - 데이터분석 준전문가 (ADsP)　[📄](assets/adsp-public.png "ADsP 자격증 보기")
-- 정보처리기사 (필기 합격) · 실기 결과 발표 예정 (12.18)
 
 ### 💻 Developer Accounts
 - Steamworks Developer　[📄](assets/steam-dashboard.png "Steamworks 대시보드 보기")
