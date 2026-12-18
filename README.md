@@ -14,3 +14,16 @@
 ### 💻 Developer Accounts
 - Steamworks Developer　[📄](assets/steam-dashboard.png "Steamworks 대시보드 보기")
 - Apple Developer Program　[📄](assets/apple-membership.png "Apple 개발자 프로그램 주문 확인 화면 보기")
+
+### 🏆 Activities & Qualifications
+
+**Activities**
+
+- Steam 게임 등록 및 출시 후 운영
+- PlayX4 게임 전시 참가
+- 상명대학교 게임전공 학생회 홍보부장
+
+**Other Qualifications**
+
+- 자동차운전면허 1종 보통
+- 태권도 3단
