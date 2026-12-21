@@ -10,7 +10,6 @@
 ### 🎓 Certifications
 - 정보처리기사　[↗](assets/engineer-public.pdf "정보처리기사 자격증 보기")
 - 데이터분석 준전문가 (ADsP)　[↗](assets/adsp-public.png "ADsP 자격증 보기")
-- AI융합역량인증제 3급
 
 ### 💻 Developer Accounts
 - Steamworks Developer　[↗](assets/steamworks.md "Steamworks 계정 및 대시보드 보기")
