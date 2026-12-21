@@ -13,7 +13,7 @@
 - AI융합역량인증제 3급
 
 ### 💻 Developer Accounts
-- Steamworks Developer　[↗](assets/steam-dashboard.png "Steamworks 대시보드 보기")
+- Steamworks Developer　[↗](assets/steamworks.md "Steamworks 계정 및 대시보드 보기")
 - Apple Developer Program　[↗](assets/apple-membership.png "Apple 개발자 프로그램 멤버십 세부 사항 보기")
 
 ### 🏆 Activities
