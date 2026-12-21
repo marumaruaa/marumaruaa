@@ -18,7 +18,7 @@
 
 ### 🏆 Activities
 
-- Steam 게임 등록 및 출시 후 운영
-- Apple App Store 모바일 앱 출시 예정
+- Steam 게임 등록 및 출시 후 운영　[↗](assets/operation-steam.png "Operation Steam 상점 화면 보기")
+- Apple App Store 모바일 앱 출시 예정　[↗](assets/hamjji-app-store.png "햄찌가 한가득 심사 대기 화면 보기")
 - 게임제작업 등록 및 개인사업자 운영 중
 - PlayX4 게임 전시 참가
