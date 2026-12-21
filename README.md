@@ -14,7 +14,7 @@
 
 ### 💻 Developer Accounts
 - Steamworks Developer　[↗](assets/steam-dashboard.png "Steamworks 대시보드 보기")
-- Apple Developer Program　[↗](assets/apple-membership.png "Apple 개발자 프로그램 주문 확인 화면 보기")
+- Apple Developer Program　[↗](assets/apple-membership.png "Apple 개발자 프로그램 멤버십 세부 사항 보기")
 
 ### 🏆 Activities
 
